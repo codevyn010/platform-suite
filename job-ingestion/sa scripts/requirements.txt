@@ -1,0 +1,5 @@
+# SA Youth API ingest (main.py) — keep in sync with Dockerfile pip install
+certifi>=2024.0.0
+python-dotenv>=1.0.0
+pymongo>=4.6.0
+requests>=2.31.0

@@ -1,0 +1,1502 @@
+[
+  {
+    "user_id": "user_016",
+    "opportunity_recommendations": [
+      {
+        "uuid": "job_100",
+        "opportunity_title": "Senior Python Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.85,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Python Coding",
+          "Logic Design",
+          "System Troubleshooting",
+          "Team Code Review"
+        ],
+        "optional_skills": [
+          "Cloud Strategy",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Data Architect",
+            "score": 0.82
+          },
+          {
+            "title": "Fullstack Lead",
+            "score": 0.75
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Python Coding",
+          "Logic Design"
+        ],
+        "gaps_missing": [
+          "System Troubleshooting",
+          "Team Code Review",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "optional_matched": [
+          "Cloud Strategy"
+        ]
+      },
+      {
+        "uuid": "job_101",
+        "opportunity_title": "Junior Accountant",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7999999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Numerical Literacy",
+          "Detail Orientation",
+          "Ledger Accuracy",
+          "Tax Compliance"
+        ],
+        "optional_skills": [
+          "Financial Storytelling",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Financial Analyst",
+            "score": 0.78
+          },
+          {
+            "title": "Tax Consultant",
+            "score": 0.72
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Numerical Literacy",
+          "Detail Orientation"
+        ],
+        "gaps_missing": [
+          "Ledger Accuracy",
+          "Tax Compliance",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "optional_matched": [
+          "Financial Storytelling"
+        ]
+      },
+      {
+        "uuid": "job_102",
+        "opportunity_title": "Frontend Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.75,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Visual Polish",
+          "Responsive Layouts",
+          "User Component Logic",
+          "Performance Tuning"
+        ],
+        "optional_skills": [
+          "Design Systems",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "UI Designer",
+            "score": 0.8
+          },
+          {
+            "title": "Product Engineer",
+            "score": 0.74
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Visual Polish",
+          "Responsive Layouts"
+        ],
+        "gaps_missing": [
+          "User Component Logic",
+          "Performance Tuning",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "optional_matched": [
+          "Design Systems"
+        ]
+      },
+      {
+        "uuid": "job_103",
+        "opportunity_title": "Delivery Driver",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Navigation Precision",
+          "Route Optimization",
+          "Cargo Care",
+          "Time Discipline"
+        ],
+        "optional_skills": [
+          "Client Relations",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Logistics Coord.",
+            "score": 0.7
+          },
+          {
+            "title": "Fleet Supervisor",
+            "score": 0.65
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Navigation Precision",
+          "Route Optimization"
+        ],
+        "gaps_missing": [
+          "Cargo Care",
+          "Time Discipline",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "optional_matched": [
+          "Client Relations"
+        ]
+      },
+      {
+        "uuid": "job_104",
+        "opportunity_title": "Regional Sales Manager",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.6499999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "B2B Persuasion",
+          "Market Listening",
+          "Network Building",
+          "Negotiation Strategy"
+        ],
+        "optional_skills": [
+          "CRM Optimization",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Business Developer",
+            "score": 0.88
+          },
+          {
+            "title": "Account Executive",
+            "score": 0.82
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "B2B Persuasion",
+          "Market Listening"
+        ],
+        "gaps_missing": [
+          "Network Building",
+          "Negotiation Strategy",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "optional_matched": [
+          "CRM Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "user_024",
+    "opportunity_recommendations": [
+      {
+        "uuid": "job_100",
+        "opportunity_title": "Senior Python Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.54,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Python Coding",
+          "Logic Design",
+          "System Troubleshooting",
+          "Team Code Review"
+        ],
+        "optional_skills": [
+          "Cloud Strategy",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Data Architect",
+            "score": 0.82
+          },
+          {
+            "title": "Fullstack Lead",
+            "score": 0.75
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Python Coding",
+          "Logic Design"
+        ],
+        "gaps_missing": [
+          "System Troubleshooting",
+          "Team Code Review",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "optional_matched": [
+          "Cloud Strategy"
+        ]
+      },
+      {
+        "uuid": "job_101",
+        "opportunity_title": "Junior Accountant",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7999999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Numerical Literacy",
+          "Detail Orientation",
+          "Ledger Accuracy",
+          "Tax Compliance"
+        ],
+        "optional_skills": [
+          "Financial Storytelling",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Financial Analyst",
+            "score": 0.78
+          },
+          {
+            "title": "Tax Consultant",
+            "score": 0.72
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Numerical Literacy",
+          "Detail Orientation"
+        ],
+        "gaps_missing": [
+          "Ledger Accuracy",
+          "Tax Compliance",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "optional_matched": [
+          "Financial Storytelling"
+        ]
+      },
+      {
+        "uuid": "job_102",
+        "opportunity_title": "Frontend Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.75,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Visual Polish",
+          "Responsive Layouts",
+          "User Component Logic",
+          "Performance Tuning"
+        ],
+        "optional_skills": [
+          "Design Systems",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "UI Designer",
+            "score": 0.8
+          },
+          {
+            "title": "Product Engineer",
+            "score": 0.74
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Visual Polish",
+          "Responsive Layouts"
+        ],
+        "gaps_missing": [
+          "User Component Logic",
+          "Performance Tuning",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "optional_matched": [
+          "Design Systems"
+        ]
+      },
+      {
+        "uuid": "job_103",
+        "opportunity_title": "Delivery Driver",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Navigation Precision",
+          "Route Optimization",
+          "Cargo Care",
+          "Time Discipline"
+        ],
+        "optional_skills": [
+          "Client Relations",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Logistics Coord.",
+            "score": 0.7
+          },
+          {
+            "title": "Fleet Supervisor",
+            "score": 0.65
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Navigation Precision",
+          "Route Optimization"
+        ],
+        "gaps_missing": [
+          "Cargo Care",
+          "Time Discipline",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "optional_matched": [
+          "Client Relations"
+        ]
+      },
+      {
+        "uuid": "job_104",
+        "opportunity_title": "Regional Sales Manager",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.6499999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "B2B Persuasion",
+          "Market Listening",
+          "Network Building",
+          "Negotiation Strategy"
+        ],
+        "optional_skills": [
+          "CRM Optimization",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Business Developer",
+            "score": 0.88
+          },
+          {
+            "title": "Account Executive",
+            "score": 0.82
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "B2B Persuasion",
+          "Market Listening"
+        ],
+        "gaps_missing": [
+          "Network Building",
+          "Negotiation Strategy",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "optional_matched": [
+          "CRM Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "user_089",
+    "opportunity_recommendations": [
+      {
+        "uuid": "job_100",
+        "opportunity_title": "Senior Python Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.73,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Python Coding",
+          "Logic Design",
+          "System Troubleshooting",
+          "Team Code Review"
+        ],
+        "optional_skills": [
+          "Cloud Strategy",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Data Architect",
+            "score": 0.82
+          },
+          {
+            "title": "Fullstack Lead",
+            "score": 0.75
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Python Coding",
+          "Logic Design"
+        ],
+        "gaps_missing": [
+          "System Troubleshooting",
+          "Team Code Review",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "optional_matched": [
+          "Cloud Strategy"
+        ]
+      },
+      {
+        "uuid": "job_101",
+        "opportunity_title": "Junior Accountant",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7999999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Numerical Literacy",
+          "Detail Orientation",
+          "Ledger Accuracy",
+          "Tax Compliance"
+        ],
+        "optional_skills": [
+          "Financial Storytelling",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Financial Analyst",
+            "score": 0.78
+          },
+          {
+            "title": "Tax Consultant",
+            "score": 0.72
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Numerical Literacy",
+          "Detail Orientation"
+        ],
+        "gaps_missing": [
+          "Ledger Accuracy",
+          "Tax Compliance",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "optional_matched": [
+          "Financial Storytelling"
+        ]
+      },
+      {
+        "uuid": "job_102",
+        "opportunity_title": "Frontend Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.75,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Visual Polish",
+          "Responsive Layouts",
+          "User Component Logic",
+          "Performance Tuning"
+        ],
+        "optional_skills": [
+          "Design Systems",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "UI Designer",
+            "score": 0.8
+          },
+          {
+            "title": "Product Engineer",
+            "score": 0.74
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Visual Polish",
+          "Responsive Layouts"
+        ],
+        "gaps_missing": [
+          "User Component Logic",
+          "Performance Tuning",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "optional_matched": [
+          "Design Systems"
+        ]
+      },
+      {
+        "uuid": "job_103",
+        "opportunity_title": "Delivery Driver",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Navigation Precision",
+          "Route Optimization",
+          "Cargo Care",
+          "Time Discipline"
+        ],
+        "optional_skills": [
+          "Client Relations",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Logistics Coord.",
+            "score": 0.7
+          },
+          {
+            "title": "Fleet Supervisor",
+            "score": 0.65
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Navigation Precision",
+          "Route Optimization"
+        ],
+        "gaps_missing": [
+          "Cargo Care",
+          "Time Discipline",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "optional_matched": [
+          "Client Relations"
+        ]
+      },
+      {
+        "uuid": "job_104",
+        "opportunity_title": "Regional Sales Manager",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.6499999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "B2B Persuasion",
+          "Market Listening",
+          "Network Building",
+          "Negotiation Strategy"
+        ],
+        "optional_skills": [
+          "CRM Optimization",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Business Developer",
+            "score": 0.88
+          },
+          {
+            "title": "Account Executive",
+            "score": 0.82
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "B2B Persuasion",
+          "Market Listening"
+        ],
+        "gaps_missing": [
+          "Network Building",
+          "Negotiation Strategy",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "optional_matched": [
+          "CRM Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "user_112",
+    "opportunity_recommendations": [
+      {
+        "uuid": "job_100",
+        "opportunity_title": "Senior Python Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.67,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Python Coding",
+          "Logic Design",
+          "System Troubleshooting",
+          "Team Code Review"
+        ],
+        "optional_skills": [
+          "Cloud Strategy",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Data Architect",
+            "score": 0.82
+          },
+          {
+            "title": "Fullstack Lead",
+            "score": 0.75
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Python Coding",
+          "Logic Design"
+        ],
+        "gaps_missing": [
+          "System Troubleshooting",
+          "Team Code Review",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "optional_matched": [
+          "Cloud Strategy"
+        ]
+      },
+      {
+        "uuid": "job_101",
+        "opportunity_title": "Junior Accountant",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7999999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Numerical Literacy",
+          "Detail Orientation",
+          "Ledger Accuracy",
+          "Tax Compliance"
+        ],
+        "optional_skills": [
+          "Financial Storytelling",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Financial Analyst",
+            "score": 0.78
+          },
+          {
+            "title": "Tax Consultant",
+            "score": 0.72
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Numerical Literacy",
+          "Detail Orientation"
+        ],
+        "gaps_missing": [
+          "Ledger Accuracy",
+          "Tax Compliance",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "optional_matched": [
+          "Financial Storytelling"
+        ]
+      },
+      {
+        "uuid": "job_102",
+        "opportunity_title": "Frontend Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.75,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Visual Polish",
+          "Responsive Layouts",
+          "User Component Logic",
+          "Performance Tuning"
+        ],
+        "optional_skills": [
+          "Design Systems",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "UI Designer",
+            "score": 0.8
+          },
+          {
+            "title": "Product Engineer",
+            "score": 0.74
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Visual Polish",
+          "Responsive Layouts"
+        ],
+        "gaps_missing": [
+          "User Component Logic",
+          "Performance Tuning",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "optional_matched": [
+          "Design Systems"
+        ]
+      },
+      {
+        "uuid": "job_103",
+        "opportunity_title": "Delivery Driver",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Navigation Precision",
+          "Route Optimization",
+          "Cargo Care",
+          "Time Discipline"
+        ],
+        "optional_skills": [
+          "Client Relations",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Logistics Coord.",
+            "score": 0.7
+          },
+          {
+            "title": "Fleet Supervisor",
+            "score": 0.65
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Navigation Precision",
+          "Route Optimization"
+        ],
+        "gaps_missing": [
+          "Cargo Care",
+          "Time Discipline",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "optional_matched": [
+          "Client Relations"
+        ]
+      },
+      {
+        "uuid": "job_104",
+        "opportunity_title": "Regional Sales Manager",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.6499999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "B2B Persuasion",
+          "Market Listening",
+          "Network Building",
+          "Negotiation Strategy"
+        ],
+        "optional_skills": [
+          "CRM Optimization",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Business Developer",
+            "score": 0.88
+          },
+          {
+            "title": "Account Executive",
+            "score": 0.82
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "B2B Persuasion",
+          "Market Listening"
+        ],
+        "gaps_missing": [
+          "Network Building",
+          "Negotiation Strategy",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "optional_matched": [
+          "CRM Optimization"
+        ]
+      }
+    ]
+  },
+  {
+    "user_id": "user_201",
+    "opportunity_recommendations": [
+      {
+        "uuid": "job_100",
+        "opportunity_title": "Senior Python Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.48,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Python Coding",
+          "Logic Design",
+          "System Troubleshooting",
+          "Team Code Review"
+        ],
+        "optional_skills": [
+          "Cloud Strategy",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Data Architect",
+            "score": 0.82
+          },
+          {
+            "title": "Fullstack Lead",
+            "score": 0.75
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Python Coding",
+          "Logic Design"
+        ],
+        "gaps_missing": [
+          "System Troubleshooting",
+          "Team Code Review",
+          "DevOps Culture",
+          "Mentoring Juniors"
+        ],
+        "optional_matched": [
+          "Cloud Strategy"
+        ]
+      },
+      {
+        "uuid": "job_101",
+        "opportunity_title": "Junior Accountant",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7999999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Numerical Literacy",
+          "Detail Orientation",
+          "Ledger Accuracy",
+          "Tax Compliance"
+        ],
+        "optional_skills": [
+          "Financial Storytelling",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Financial Analyst",
+            "score": 0.78
+          },
+          {
+            "title": "Tax Consultant",
+            "score": 0.72
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Numerical Literacy",
+          "Detail Orientation"
+        ],
+        "gaps_missing": [
+          "Ledger Accuracy",
+          "Tax Compliance",
+          "Audit Readiness",
+          "Workflow Automation"
+        ],
+        "optional_matched": [
+          "Financial Storytelling"
+        ]
+      },
+      {
+        "uuid": "job_102",
+        "opportunity_title": "Frontend Developer",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.75,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Visual Polish",
+          "Responsive Layouts",
+          "User Component Logic",
+          "Performance Tuning"
+        ],
+        "optional_skills": [
+          "Design Systems",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "UI Designer",
+            "score": 0.8
+          },
+          {
+            "title": "Product Engineer",
+            "score": 0.74
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Visual Polish",
+          "Responsive Layouts"
+        ],
+        "gaps_missing": [
+          "User Component Logic",
+          "Performance Tuning",
+          "UX Research",
+          "Technical Writing"
+        ],
+        "optional_matched": [
+          "Design Systems"
+        ]
+      },
+      {
+        "uuid": "job_103",
+        "opportunity_title": "Delivery Driver",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.7,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "Navigation Precision",
+          "Route Optimization",
+          "Cargo Care",
+          "Time Discipline"
+        ],
+        "optional_skills": [
+          "Client Relations",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Logistics Coord.",
+            "score": 0.7
+          },
+          {
+            "title": "Fleet Supervisor",
+            "score": 0.65
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "Navigation Precision",
+          "Route Optimization"
+        ],
+        "gaps_missing": [
+          "Cargo Care",
+          "Time Discipline",
+          "Vehicle Diagnostics",
+          "Safety Training"
+        ],
+        "optional_matched": [
+          "Client Relations"
+        ]
+      },
+      {
+        "uuid": "job_104",
+        "opportunity_title": "Regional Sales Manager",
+        "location": "Nairobi (Remote-Hybrid)",
+        "is_eligible": true,
+        "final_score": 0.6499999999999999,
+        "score_breakdown": {
+          "total_skill_utility": 0.7,
+          "skill_components": {
+            "ess": 0.5,
+            "opt": 0.33
+          },
+          "preference_score": 0.8,
+          "demand_score": 0.65
+        },
+        "essential_skills": [
+          "B2B Persuasion",
+          "Market Listening",
+          "Network Building",
+          "Negotiation Strategy"
+        ],
+        "optional_skills": [
+          "CRM Optimization",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "adjacent_matches": [
+          {
+            "title": "Business Developer",
+            "score": 0.88
+          },
+          {
+            "title": "Account Executive",
+            "score": 0.82
+          }
+        ],
+        "preference_vector": {
+          "financial_importance": 0.9,
+          "work_environment_importance": 0.6,
+          "career_advancement_importance": 0.85,
+          "work_life_balance_importance": 0.4,
+          "job_security_importance": 0.7,
+          "task_preference_importance": 0.8,
+          "social_impact_importance": 0.6
+        },
+        "essential_matched": [
+          "B2B Persuasion",
+          "Market Listening"
+        ],
+        "gaps_missing": [
+          "Network Building",
+          "Negotiation Strategy",
+          "Impact Reporting",
+          "Cross-team Coaching"
+        ],
+        "optional_matched": [
+          "CRM Optimization"
+        ]
+      }
+    ]
+  }
+]

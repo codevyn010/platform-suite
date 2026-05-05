@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+/* ── Brand Design System Theme (Tailwind v4) ── */
+@theme {
+  /* Brand Colors — from example.com */
+  --color-brand-green: #00FF91;
+  --color-brand-gray: #F8F5F0;
+  --color-soft-green: #E4F8E2;
+  --color-green-2: #26B87D;
+  --color-green-3: #247066;
+  --color-oxford-blue: #002147;
+  --color-light-green: #D7FFEF;
+  --color-border-light: #E5E7EB;
+  --color-text-muted: #6B7280;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info-blue: #3B82F6;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Transitions */
+  --transition-duration-fast: 150ms;
+  --transition-duration-normal: 200ms;
+  --transition-duration-slow: 300ms;
+}
+
+/* Custom range slider styles */
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 8px;
+  background: #E4F8E2;
+  outline: none;
+  opacity: 1;
+  transition: opacity 0.2s;
+}
+
+input[type="range"]:hover {
+  opacity: 1;
+}
+
+/* Webkit slider thumb */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #00FF91;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 255, 145, 0.3);
+  transition: all 0.2s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  background: #00E682;
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 255, 145, 0.4);
+}
+
+/* Firefox slider thumb */
+input[type="range"]::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #00FF91;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 255, 145, 0.3);
+  transition: all 0.2s;
+}
+
+input[type="range"]::-moz-range-thumb:hover {
+  background: #00E682;
+  transform: scale(1.1);
+  box-shadow: 0 4px 8px rgba(0, 255, 145, 0.4);
+}
+
+/* Firefox slider track */
+input[type="range"]::-moz-range-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 8px;
+  background: #E4F8E2;
+  border: none;
+}

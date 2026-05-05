@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface-bg font-sans text-text-dark antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-card border border-surface-border rounded shadow-sm;
+  }
+
+  .card-top-accent {
+    @apply card border-t-[3px] border-t-green-primary;
+  }
+
+  .section-label {
+    @apply text-xs font-bold uppercase tracking-widest text-text-muted mb-1;
+  }
+}
+
+/* Recharts tooltip */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  border-radius: 4px !important;
+  border: 1px solid #d6d6d6 !important;
+  font-size: 13px !important;
+}

@@ -1,0 +1,17 @@
+# Scraper dependencies (from code imports)
+# MongoDB
+dnspython>=2.4.0
+motor>=3.3.0
+pymongo>=4.6.0
+certifi>=2023.0.0  # CA bundle for SSL (fixes CERTIFICATE_VERIFY_FAILED on macOS)
+
+# Selenium + Chrome
+selenium>=4.16.0
+webdriver-manager>=4.0.0
+selenium-stealth>=1.0.6
+seleniumbase>=4.47.0
+
+# Utilities
+python-dotenv>=1.0.0
+python-dateutil>=2.8.0
+requests>=2.31.0
